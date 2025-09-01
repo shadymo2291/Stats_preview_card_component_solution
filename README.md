@@ -10,7 +10,7 @@
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: https://github.com/shadymo2291/Stats_preview_card_component_solution
 
 ### Built with
 
@@ -21,7 +21,7 @@
 
 ### What I learned
 
-in this project i used some CSS properties to help for responsive font size, such as @media, also i learned how to use pseudo-element and transition and animation
+In this project, I used some CSS properties to help with responsive font size, such as @media, also I learned how to use pseudo-elements, transition, and animation
 
 To see how you can add code snippets, see below:
 .container .card .image {
@@ -38,7 +38,7 @@ position: absolute;
 
 ### Continued development
 
-I want to learn more about responsive websites and how to use pseudo-element.
+I want to learn more about responsive websites and how to use pseudo-elements.
 
 ### Useful resources
 
