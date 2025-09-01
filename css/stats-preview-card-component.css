@@ -1,0 +1,177 @@
+body {
+    font-family: "Lexend Deca", sans-serif;
+    background-color: #090b1aff;
+}
+* {
+    box-sizing: border-box;
+}
+:root {
+    --main-color: #aa5cdbff;
+    --card-background-color: #1c1a38ff;
+    --p_color: #ffffffbf;
+    --state-color: #ffffff99;
+    --p_Font_size: 15px;
+    --p_border-reduis: 10px;
+}
+
+.container {
+    width: 800px;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+@media (max-width: 768px) {
+    .container {
+        width: 370px;
+        padding: 2rem;
+    }
+}
+.container .card {
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: var(--card-background-color);
+    border-radius: var(--p_border-reduis);
+}
+@media (max-width: 768px) {
+    .container .card {
+        display: flex;
+        flex-direction: column;
+    }
+}
+.container .card > div {
+    width: 50%;
+}
+@media (max-width: 768px) {
+    .container .card > div {
+    width: 100%;
+    }
+}
+.container .card .image {
+    position: relative;
+}
+.container .card .image::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    border-radius: 0 var(--p_border-reduis) var(--p_border-reduis) 0;
+    background-color: #7c00c977;
+    position: absolute;
+}
+.container .card .image img {
+    border-radius: 0 var(--p_border-reduis) var(--p_border-reduis) 0;
+    max-width: 100%;
+    display: block;
+}
+@media (max-width: 768px) {
+    .container .card .image img {
+        max-width: 100%;
+        border-radius: var(--p_border-reduis) var(--p_border-reduis) 0 0;
+    }
+}
+.container .card .info {
+    padding: 3.5rem;
+    padding-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+@media (max-width: 768px) {
+    .container .card .info {
+        padding: 2.5rem 1.7rem 1.5rem;
+        text-align: center;
+    }
+}
+.container .card .info .para p:nth-child(1) {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+.container .card .info .para p:nth-child(1) span {
+    color: var(--main-color);
+}
+.container .card .info .para p:nth-child(2) {
+    font-size: .7rem;
+    color: var(--p_color);
+    line-height: 1.7;
+}
+@media (max-width: 768px) {
+    .container .card .info .para p:nth-child(2) {
+        font-size: .9rem;
+    }
+}
+.container .card .info .number {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Inter", sans-serif;
+    margin: 2.5rem 0;
+}
+.container .card .info .number > div p:nth-child(1) {
+    margin: 0;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+.container .card .info .number > div p:nth-child(2) {
+    margin: 0;
+    margin-top: .2rem;
+    font-size: .7rem;
+    color: var(--state-color);
+    text-transform: uppercase;
+}
+@media (max-width: 768px) {
+    .container .card .info .number {
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 1.5rem 0 1rem;
+    }
+    .container .card .info .number > div:nth-child(2) {
+        margin: 1.5rem 0;
+    }
+    .container .card .info .number > div p:nth-child(2) {
+        margin-top: .5rem
+    }
+}
+p.footer {
+    width: 100%;
+    text-align: center;
+    font-size: 0.7rem;
+    margin: 0;
+    position: absolute;
+    bottom: -6rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+p.footer span {
+    font-size: 1rem;
+    color: var(--main-color);
+    text-decoration: underline;
+    cursor: pointer;
+    animation: names 4s linear infinite;
+}
+@media (max-width: 768px) {
+    p.footer {
+        width: 50%;
+        bottom: -3rem;
+        line-height: 1.5;
+        padding-bottom: 1rem;
+    }
+    p.footer span {
+        font-size: 0.8rem;
+    }
+}
+    
+@keyframes names {
+    0%, 100% {
+        color: #00962a;
+    }
+    25% {
+        color: #009688;
+    }
+    50% {
+        color: #2196f3;
+    }
+    75% {
+        color: #9c27b0;
+    }
+}
